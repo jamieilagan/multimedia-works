@@ -375,6 +375,47 @@ body::before {
   font-weight: 600;
 }
 
+.portfolio-download-card {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  border-radius: 1.25rem;
+  box-shadow: 0 24px 40px rgba(15, 23, 42, 0.06);
+}
+
+.portfolio-download-card p {
+  margin: 0 0 1.25rem;
+  color: #475569;
+  line-height: 1.75;
+}
+
+.portfolio-download-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.85rem 1.5rem;
+  border: 1px solid #0f172a;
+  border-radius: 999px;
+  background: #0f172a;
+  color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.portfolio-download-button:hover {
+  background: #fff;
+  color: #0f172a;
+}
+
+.portfolio-download-button:focus-visible {
+  outline: 3px solid #38bdf8;
+  outline-offset: 3px;
+}
+
 .carousel-button {
   border: 1px solid rgba(15, 23, 42, 0.12);
   background: #fff;
